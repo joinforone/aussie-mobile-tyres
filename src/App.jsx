@@ -294,7 +294,7 @@ export default function App() {
           <nav style={styles.nav}>
             <a href="#services" style={styles.navLink}>Services</a>
             <a href="#why" style={styles.navLink}>Why Us</a>
-            <a href="#contact" style={styles.callButton}>☎ Call Now</a>
+            <a href="tel:0422622223" style={styles.callButton}>☎ Call Now</a>
           </nav>
         </div>
       </header>
